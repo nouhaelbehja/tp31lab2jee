@@ -1,0 +1,12 @@
+{
+  "method": "POST",
+  "url": "http://localhost:8123/publish",
+  "request": {
+    "message": "Je suis Nouha de 2ITE",
+    "sender": "Nouha",
+    "subject": "Verification capture",
+    "priority": "HAUTE"
+  },
+  "status": 200,
+  "response": "Message Published"
+}
